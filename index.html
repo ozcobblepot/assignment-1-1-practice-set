@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>World Landmarks — Interactive Showcase</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Famous Landmark Places</h1>
+    <p class="subtitle">An interactive isometric map interface, select a landmark below.</p>
+
+    <div class="buttons-row" role="tablist" aria-label="Landmark list">
+      <button type="button" class="landmark-btn active" data-image="eiffel-tower.png" data-name="Eiffel Tower" data-city="Paris" data-country="France" data-description="The wrought-iron lattice tower built in 1889; an enduring symbol of Paris." data-colors="#A97142,#E0B89B" aria-pressed="true">Paris</button>
+      <button type="button" class="landmark-btn" data-image="statue-of-liberty.png" data-name="Statue of Liberty" data-city="New York" data-country="USA" data-description="A gift from France standing in New York Harbor, symbolizing freedom." data-colors="#007C91,#00B5AD">New York</button>
+      <button type="button" class="landmark-btn" data-image="colosseum.png" data-name="Colosseum" data-city="Rome" data-country="Italy" data-description="Ancient amphitheatre and enduring symbol of Imperial Rome." data-colors="#C74F2A,#EFA089">Rome</button>
+      <button type="button" class="landmark-btn" data-image="pyramid-of-giza.png" data-name="Pyramids of Giza" data-city="Giza" data-country="Egypt" data-description="Ancient monumental pyramids, among the oldest human-made wonders." data-colors="#D6B76B,#F7E7A6">Cairo</button>
+      <button type="button" class="landmark-btn" data-image="great-wall-china.png" data-name="Great Wall" data-city="Beijing" data-country="China" data-description="A vast, historic defensive wall winding across China’s northern terrain." data-colors="#8B0000,#C14B4B">Beijing</button>
+      <button type="button" class="landmark-btn" data-image="sydney-opera.png" data-name="Sydney Opera House" data-city="Sydney" data-country="Australia" data-description="The sail‑like performing arts centre on Sydney Harbour." data-colors="#0C9BD9,#87D1FF">Sydney</button>
+      <button type="button" class="landmark-btn" data-image="tower-pisa.png" data-name="Leaning Tower" data-city="Pisa" data-country="Italy" data-description="The famously tilting bell tower next to Pisa’s cathedral." data-colors="#8A9B4F,#C6D197">Pisa</button>
+      <button type="button" class="landmark-btn" data-image="sagrada-familia.png" data-name="Sagrada Família" data-city="Barcelona" data-country="Spain" data-description="Gaudí’s monumental, still‑unfinished basilica with unique organic forms." data-colors="#FF7A3D,#FFC37A">Barcelona</button>
+    </div>
+  </header>
+
+  <main class="container">
+
+
+    <section class="display-area" aria-live="polite">
+      <figure class="landmark-figure">
+        <div class="landmark-title" aria-hidden="true">Eiffel Tower</div>
+
+        <div class="image-wrap">
+          <button id="prev-btn" class="nav-btn" type="button" aria-label="Previous landmark">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+
+          <img id="landmark-image" src="assets/eiffel-tower.png" alt="Eiffel Tower" width="900" height="600">
+
+          <button id="next-btn" class="nav-btn" type="button" aria-label="Next landmark">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+
+        <figcaption class="landmark-meta">
+          <h2 class="landmark-name">Eiffel Tower</h2>
+          <div class="landmark-location">Paris, France</div>
+          <p class="desc">The wrought-iron lattice tower built in 1889; an enduring symbol of Paris.</p>
+        </figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
